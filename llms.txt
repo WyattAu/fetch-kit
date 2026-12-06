@@ -1,0 +1,15 @@
+# fetch-kit
+
+> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [fetch-kit](https://docs.rs/fetch-kit): v?, 
+- [resilient-fetch](https://docs.rs/resilient-fetch): v0.1.1, DEPRECATED: renamed to fetch-kit. Resilient HTTP client for Rust: retry, circuit breaker, connection pooling, and typed JSON helpers built on reqwest
+
+## Docs
+
+- [fetch-kit site](https://fetch-kit.wyattau.com/)
+- [Source](https://github.com/WyattAu/fetch-kit)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
