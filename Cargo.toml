@@ -20,7 +20,7 @@ async-trait = "0.1"
 url = "2"
 
 # Estate loop-retry: exponential backoff + jitter semantics for RetryMiddleware.
-loop-retry = "0.1.1"
+loop-retry = "0.2"
 
 # Time is needed by the bundled throttle/timeout middleware (retry gets its
 # sleeping from loop-retry itself).
