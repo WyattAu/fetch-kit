@@ -1,10 +1,10 @@
 # fetch-kit
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Resilient HTTP client for Rust: retry, circuit breaker, connection pooling, and typed JSON helpers built on reqwest, with a native middleware stack that mirrors the reqwest-middleware shape. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [fetch-kit](https://docs.rs/fetch-kit): v?, 
+- [fetch-kit](https://docs.rs/fetch-kit): v0.2.3, Resilient HTTP client for Rust: retry, circuit breaker, connection pooling, and typed JSON helpers built on reqwest, with a native middleware stack that mirrors the reqwest-middleware shape
 - [resilient-fetch](https://docs.rs/resilient-fetch): v0.1.1, DEPRECATED: renamed to fetch-kit. Resilient HTTP client for Rust: retry, circuit breaker, connection pooling, and typed JSON helpers built on reqwest
 
 ## Docs
