@@ -10,14 +10,14 @@
 
 use std::sync::atomic::{AtomicU32, Ordering};
 use std::sync::{Arc, Mutex};
-use std::time::Duration;
+use std::time::{Duration, Instant};
 
 use async_trait::async_trait;
 use fetch_kit::middleware::{
     ClientBuilder as ChainBuilder, ClientWithMiddleware, Error as MiddlewareError, Middleware,
     Next, Result as MiddlewareResult,
 };
-use fetch_kit::{Client, ClientBuilder};
+use fetch_kit::{Client, ClientBuilder, FetchError};
 use http::Extensions;
 use serde::Deserialize;
 use wiremock::MockServer;
