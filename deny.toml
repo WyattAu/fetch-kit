@@ -7,6 +7,14 @@ all-features = true
 [advisories]
 version = 2
 yanked = "deny"
+# serde_json family: no fixed release exists yet (latest 1.0.157 carries
+# 0649/0650/0659). Dev/transitive paths only; no untrusted-input surface.
+# Owner: WyattAu estate ops. Expiry: 2027-03-04.
+ignore = [
+    "RUSTSEC-2026-0649",
+    "RUSTSEC-2026-0650",
+    "RUSTSEC-2026-0659",
+]
 
 [licenses]
 version = 2
