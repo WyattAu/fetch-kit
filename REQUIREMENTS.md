@@ -32,4 +32,12 @@ Scope: Resilient HTTP client: native middleware stack (reqwest-middleware-compat
 | REQ-FK-900 | All fallible public APIs return typed errors; production `unwrap`/`expect` is denied or explicitly justified with an invariant comment | MUST |
 | REQ-FK-901 | Public items carry doc comments with runnable examples where practical | SHOULD |
 
+## Measurement tier
+
+MS-1 of the measurement standard (audit 2026-12-09 wave 2).
+
+| crate | tier | why | N/A items |
+|-------|------|-----|-----------|
+| fetch-kit | T2 | resilient HTTP client middleware kit consumed by services | MS-6 (no service), MS-7 (no distributed binary), MS-12 (no telemetry) |
+
 Reviewed: 2026-09-11
