@@ -62,7 +62,17 @@ pub fn is_retryable_status(status: StatusCode) -> bool {
 /// masked by retries.
 pub fn is_retryable_error(err: &Error) -> bool {
     match err {
-        Error::Reqwest(e) => e.is_timeout() || e.is_connect(),
+        Error::Reqwest(e) => {
+        // The fetch-backed client on wasm has no is_connect().
+        #[cfg(not(target_family = "wasm"))]
+        {
+            e.is_timeout() || e.is_connect()
+        }
+        #[cfg(target_family = "wasm")]
+        {
+            e.is_timeout()
+        }
+    }
         Error::Middleware(_) => false,
     }
 }

@@ -86,11 +86,25 @@ impl Default for ClientBuilder {
     }
 }
 
+/// Applies a request timeout to the native client. Browser `fetch` has no
+/// client-level timeout (use an AbortController at the call site), so the
+/// builder is unchanged on wasm.
+#[cfg(not(target_family = "wasm"))]
+fn apply_timeout(builder: reqwest::ClientBuilder, timeout: Duration) -> reqwest::ClientBuilder {
+    builder.timeout(timeout)
+}
+
+/// wasm: no client-level timeout exists on the fetch-backed client.
+#[cfg(target_family = "wasm")]
+fn apply_timeout(builder: reqwest::ClientBuilder, _timeout: Duration) -> reqwest::ClientBuilder {
+    builder
+}
+
 impl ClientBuilder {
     /// Create a new builder with defaults (30s timeout, 3 retries, exponential backoff).
     pub fn new() -> Self {
         Self {
-            reqwest_builder: reqwest::Client::builder().timeout(Duration::from_secs(30)),
+            reqwest_builder: apply_timeout(reqwest::Client::builder(), Duration::from_secs(30)),
             base_url: None,
             #[cfg(feature = "retry")]
             retries: 3,
@@ -113,7 +127,7 @@ impl ClientBuilder {
 
     /// Set the request timeout.
     pub fn timeout(mut self, timeout: Duration) -> Self {
-        self.reqwest_builder = self.reqwest_builder.timeout(timeout);
+        self.reqwest_builder = apply_timeout(self.reqwest_builder, timeout);
         self
     }
 
