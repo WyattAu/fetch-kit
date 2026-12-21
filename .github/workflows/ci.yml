@@ -41,3 +41,17 @@ jobs:
       - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
       - name: wire tests (all features)
         run: cargo test --all-features --test wire -- --nocapture
+
+  metrics-block:
+    name: README managed block is current
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - name: Install estate-metrics (prebuilt)
+        run: |
+          curl -fsSL -o em.tgz https://github.com/WyattAu/estate-metrics/releases/download/v0.1.0/metrics-cli-x86_64-unknown-linux-gnu.tar.gz
+          tar xzf em.tgz
+          ./estate-metrics --version
+      - name: Render check
+        run: ./estate-metrics render readme README.md --snapshot .estate/metrics/snapshot.json --check
