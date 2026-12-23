@@ -1,7 +1,7 @@
 {
   "data": {
-    "collected_at": "2026-12-23T01:48:58Z",
-    "commit": "432cfe4",
+    "collected_at": "2026-12-23T05:00:12Z",
+    "commit": "d6f3a44",
     "families": {
       "cargo": {
         "data": {
@@ -16,13 +16,13 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.cargo",
-        "updated_at": "2026-12-23T01:48:51Z",
+        "updated_at": "2026-12-23T05:00:07Z",
         "ver": 1
       },
       "ci": {
         "data": {
           "last_failure": {
-            "at": "2026-12-23T01:41:08Z",
+            "at": "2026-12-23T01:49:06Z",
             "workflow": "CI"
           },
           "pass_rate": 0.6,
@@ -35,7 +35,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.ci",
-        "updated_at": "2026-12-23T01:48:52Z",
+        "updated_at": "2026-12-23T05:00:09Z",
         "ver": 1
       },
       "code": {
@@ -52,7 +52,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.code",
-        "updated_at": "2026-12-23T01:48:54Z",
+        "updated_at": "2026-12-23T05:00:11Z",
         "ver": 1
       },
       "competitors": {
@@ -68,64 +68,15 @@
               "open_issues": 8,
               "stars": 0,
               "version": "0.2.4"
-            },
-            {
-              "crate": "reqwest",
-              "direct_deps": 11,
-              "downloads": 1076689702,
-              "github": "seanmonstar/reqwest",
-              "license": "Apache-2.0",
-              "msrv": "n/a",
-              "open_issues": 508,
-              "stars": 12047,
-              "version": "0.13.5"
-            },
-            {
-              "crate": "ureq",
-              "direct_deps": 21,
-              "downloads": 324815005,
-              "github": "algesten/ureq",
-              "license": "Apache-2.0",
-              "msrv": "n/a",
-              "open_issues": 50,
-              "stars": 2253,
-              "version": "3.6.0"
-            },
-            {
-              "crate": "hyper",
-              "direct_deps": 17,
-              "downloads": 1311703550,
-              "github": "hyperium/hyper",
-              "license": "MIT",
-              "msrv": "n/a",
-              "open_issues": 230,
-              "stars": 16604,
-              "version": "1.13.1"
-            },
-            {
-              "crate": "isahc",
-              "direct_deps": 12,
-              "downloads": 18931094,
-              "github": "sagebind/isahc",
-              "license": "MIT",
-              "msrv": "n/a",
-              "open_issues": 41,
-              "stars": 793,
-              "version": "2.0.2"
             }
           ],
-          "set": [
-            "reqwest",
-            "ureq",
-            "hyper",
-            "isahc"
-          ],
+          "set": [],
           "source": "crates.io API + GitHub API + raw manifests",
           "status": "ok"
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.competitors",
-        "updated_at": "2026-12-23T01:48:58Z",
+        "updated_at": "2026-12-23T05:00:12Z",
         "ver": 1
       },
       "docs": {
@@ -139,12 +90,12 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.docs",
-        "updated_at": "2026-12-23T01:48:58Z",
+        "updated_at": "2026-12-23T05:00:12Z",
         "ver": 1
       },
       "git": {
         "data": {
-          "commits_90d": 52,
+          "commits_90d": 53,
           "contributors": 3,
           "last_commit_age_days": 0,
           "source": "git log/shortlog/tag",
@@ -153,7 +104,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.git",
-        "updated_at": "2026-12-23T01:48:58Z",
+        "updated_at": "2026-12-23T05:00:12Z",
         "ver": 1
       },
       "graph": {
@@ -196,7 +147,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.graph",
-        "updated_at": "2026-12-23T01:48:58Z",
+        "updated_at": "2026-12-23T05:00:12Z",
         "ver": 1
       },
       "platform": {
@@ -215,7 +166,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.platform",
-        "updated_at": "2026-12-23T01:48:54Z",
+        "updated_at": "2026-12-23T05:00:11Z",
         "ver": 1
       },
       "security": {
@@ -258,7 +209,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.security",
-        "updated_at": "2026-12-23T01:48:54Z",
+        "updated_at": "2026-12-23T05:00:11Z",
         "ver": 1
       },
       "size": {
@@ -268,7 +219,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.size",
-        "updated_at": "2026-12-23T01:48:58Z",
+        "updated_at": "2026-12-23T05:00:12Z",
         "ver": 1
       }
     },
@@ -321,6 +272,6 @@
   },
   "fmt": "estate.data",
   "kind": "estate.metrics.snapshot",
-  "updated_at": "2026-12-23T01:48:58Z",
+  "updated_at": "2026-12-23T05:00:12Z",
   "ver": 1
 }

@@ -39,10 +39,6 @@ Resilient HTTP client for Rust: retry, circuit breaker, connection pooling, and 
 | Crate | Version | Downloads | Stars | Open issues | MSRV | Direct deps |
 |---|---|---|---|---|---|---|
 | fetch-kit | 0.2.4 | 2558 | 0 | 8 | n/a | 10 |
-| reqwest | 0.13.5 | 1076689702 | 12047 | 508 | n/a | 11 |
-| ureq | 3.6.0 | 324815005 | 2253 | 50 | n/a | 21 |
-| hyper | 1.13.1 | 1311703550 | 16604 | 230 | n/a | 17 |
-| isahc | 2.0.2 | 18931094 | 793 | 41 | n/a | 12 |
 
 *Measured from crates.io and GitHub APIs on 2026-12-23. Sources in the snapshot.*
 
