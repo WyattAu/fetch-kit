@@ -20,9 +20,19 @@ Resilient HTTP client for Rust: retry, circuit breaker, connection pooling, and 
 | cargo.version.published | 0.2.4 | measured | https://crates.io/crates/fetch-kit |
 | cargo.downloads | 2,558 | measured | https://crates.io/crates/fetch-kit |
 | workspace.crate_count | 1 | measured | cargo metadata |
-| ci.pass_rate.30d | 62.1 % | measured | https://github.com/WyattAu/fetch-kit/actions |
-| ci.runs_completed.30d | 58 | measured | https://github.com/WyattAu/fetch-kit/actions |
+| ci.pass_rate.30d | 64.4 % | measured | https://github.com/WyattAu/fetch-kit/actions |
+| ci.runs_completed.30d | 59 | measured | https://github.com/WyattAu/fetch-kit/actions |
 | security.advisories.open | 6 open (details after fix) | measured | cargo audit |
+
+## Platform compatibility
+
+| Dimension | Value |
+|---|---|
+| MSRV | 1.85 |
+| Edition | 2024 |
+| no_std | false |
+| wasm target tested in CI | false |
+| crate type | lib |
 
 <!-- estate-metrics managed: end -->
 
