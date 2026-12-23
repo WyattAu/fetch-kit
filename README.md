@@ -24,6 +24,52 @@ Resilient HTTP client for Rust: retry, circuit breaker, connection pooling, and 
 | ci.runs_completed.30d | 60 | measured | https://github.com/WyattAu/fetch-kit/actions |
 | security.advisories.open | 6 open (details after fix) | measured | cargo audit |
 
+```mermaid
+---
+config:
+    xyChart:
+        width: 700
+        height: 300
+---
+xychart-beta
+    title "cargo.downloads"
+    x-axis [
+        "12-21",
+        "12-22",
+        "12-23",
+        "12-23",
+        "12-23",
+        "12-23",
+        "12-23",
+        "12-23"
+    ]
+    y-axis 0 --> *
+    line [2499, 2519, 2558, 2558, 2558, 2558, 2558, 2558]
+```
+
+```mermaid
+---
+config:
+    xyChart:
+        width: 700
+        height: 300
+---
+xychart-beta
+    title "ci.pass_rate.30d"
+    x-axis [
+        "12-21",
+        "12-22",
+        "12-23",
+        "12-23",
+        "12-23",
+        "12-23",
+        "12-23",
+        "12-23"
+    ]
+    y-axis 0 --> *
+    line [0.603, 0.6, 0.6, 0.621, 0.621, 0.644, 0.6, 0.6]
+```
+
 ## Platform compatibility
 
 | Dimension | Value |
