@@ -1,12 +1,12 @@
 {
   "data": {
-    "collected_at": "2026-12-22T13:12:13Z",
-    "commit": "c10520c",
+    "collected_at": "2026-12-23T01:34:34Z",
+    "commit": "5b0432b",
     "families": {
       "cargo": {
         "crate": "fetch-kit",
-        "downloads": 2536,
-        "downloads_recent": 2531,
+        "downloads": 2558,
+        "downloads_recent": 2553,
         "source": "https://crates.io/crates/fetch-kit",
         "status": "ok",
         "version_local": "0.2.4",
@@ -46,9 +46,9 @@
         "unregistered": 6
       },
       "git": {
-        "commits_90d": 45,
+        "commits_90d": 46,
         "contributors": 3,
-        "last_commit_age_days": 1,
+        "last_commit_age_days": 0,
         "source": "git log/shortlog/tag",
         "status": "ok",
         "tags": 3
@@ -145,7 +145,7 @@
         "name": "cargo.downloads",
         "source": "https://crates.io/crates/fetch-kit",
         "unit": "count",
-        "value": 2536
+        "value": 2558
       },
       {
         "label": "measured",
@@ -181,6 +181,6 @@
   },
   "fmt": "estate.data",
   "kind": "estate.metrics.snapshot",
-  "updated_at": "2026-12-22T13:12:13Z",
+  "updated_at": "2026-12-23T01:34:34Z",
   "ver": 1
 }
