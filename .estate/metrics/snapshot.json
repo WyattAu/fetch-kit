@@ -1,7 +1,7 @@
 {
   "data": {
-    "collected_at": "2026-12-23T01:34:34Z",
-    "commit": "5b0432b",
+    "collected_at": "2026-12-23T01:35:32Z",
+    "commit": "cb511a3",
     "families": {
       "cargo": {
         "crate": "fetch-kit",
@@ -18,9 +18,9 @@
           "at": "2026-12-21T12:43:24Z",
           "workflow": "CI"
         },
-        "pass_rate": 0.6,
+        "pass_rate": 0.621,
         "repo": "WyattAu/fetch-kit",
-        "runs_completed": 60,
+        "runs_completed": 58,
         "runs_success": 36,
         "source": "https://github.com/WyattAu/fetch-kit/actions",
         "status": "ok",
@@ -37,6 +37,19 @@
         "unsafe_blocks": 1,
         "unwrap_expect": 106
       },
+      "competitors": {
+        "rows": [
+          {
+            "crate": "WyattAu",
+            "error": "https://crates.io/api/v1/crates/WyattAu: https://crates.io/api/v1/crates/WyattAu: status code 404",
+            "gh_error": "gh: https://api.github.com/repos/WyattAu: status code 404",
+            "github": "WyattAu"
+          }
+        ],
+        "set": [],
+        "source": "crates.io API + GitHub API + raw manifests",
+        "status": "ok"
+      },
       "docs": {
         "by_kind": {},
         "by_status": {},
@@ -46,7 +59,7 @@
         "unregistered": 6
       },
       "git": {
-        "commits_90d": 46,
+        "commits_90d": 47,
         "contributors": 3,
         "last_commit_age_days": 0,
         "source": "git log/shortlog/tag",
@@ -89,6 +102,19 @@
         "lock_packages": 265,
         "source": "Cargo.lock",
         "status": "ok"
+      },
+      "platform": {
+        "async_runtime": "tokio/async",
+        "ci_os_runners": 3,
+        "crate_type": [
+          "lib"
+        ],
+        "edition": "2024",
+        "msrv": "1.85",
+        "no_std": false,
+        "source": "Cargo.toml + source scan + CI config",
+        "status": "ok",
+        "wasm_ci_tested": false
       },
       "security": {
         "advisories": [
@@ -159,14 +185,14 @@
         "name": "ci.pass_rate.30d",
         "source": "https://github.com/WyattAu/fetch-kit/actions",
         "unit": "ratio",
-        "value": 0.6
+        "value": 0.621
       },
       {
         "label": "measured",
         "name": "ci.runs_completed.30d",
         "source": "https://github.com/WyattAu/fetch-kit/actions",
         "unit": "count",
-        "value": 60
+        "value": 58
       },
       {
         "label": "measured",
@@ -181,6 +207,6 @@
   },
   "fmt": "estate.data",
   "kind": "estate.metrics.snapshot",
-  "updated_at": "2026-12-23T01:34:34Z",
+  "updated_at": "2026-12-23T01:35:32Z",
   "ver": 1
 }
