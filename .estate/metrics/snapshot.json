@@ -1,7 +1,7 @@
 {
   "data": {
-    "collected_at": "2026-12-22T13:30:00Z",
-    "commit": "6cbe71a",
+    "collected_at": "2026-12-23T01:48:58Z",
+    "commit": "432cfe4",
     "families": {
       "cargo": {
         "data": {
@@ -16,26 +16,26 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.cargo",
-        "updated_at": "2026-12-22T13:30:00Z",
+        "updated_at": "2026-12-23T01:48:51Z",
         "ver": 1
       },
       "ci": {
         "data": {
           "last_failure": {
-            "at": "2026-12-21T12:43:24Z",
+            "at": "2026-12-23T01:41:08Z",
             "workflow": "CI"
           },
-          "pass_rate": 0.638,
+          "pass_rate": 0.6,
           "repo": "WyattAu/fetch-kit",
-          "runs_completed": 58,
-          "runs_success": 37,
+          "runs_completed": 60,
+          "runs_success": 36,
           "source": "https://github.com/WyattAu/fetch-kit/actions",
           "status": "ok",
           "window_days": 30
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.ci",
-        "updated_at": "2026-12-22T13:30:00Z",
+        "updated_at": "2026-12-23T01:48:52Z",
         "ver": 1
       },
       "code": {
@@ -52,21 +52,81 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.code",
-        "updated_at": "2026-12-22T13:30:00Z",
+        "updated_at": "2026-12-23T01:48:54Z",
         "ver": 1
       },
       "competitors": {
-        "rows": [
-          {
-            "crate": "WyattAu",
-            "error": "https://crates.io/api/v1/crates/WyattAu: https://crates.io/api/v1/crates/WyattAu: status code 404",
-            "gh_error": "gh: https://api.github.com/repos/WyattAu: status code 404",
-            "github": "WyattAu"
-          }
-        ],
-        "set": [],
-        "source": "crates.io API + GitHub API + raw manifests",
-        "status": "ok"
+        "data": {
+          "rows": [
+            {
+              "crate": "fetch-kit",
+              "direct_deps": 10,
+              "downloads": 2558,
+              "github": "WyattAu/fetch-kit",
+              "license": "MIT",
+              "msrv": "n/a",
+              "open_issues": 8,
+              "stars": 0,
+              "version": "0.2.4"
+            },
+            {
+              "crate": "reqwest",
+              "direct_deps": 11,
+              "downloads": 1076689702,
+              "github": "seanmonstar/reqwest",
+              "license": "Apache-2.0",
+              "msrv": "n/a",
+              "open_issues": 508,
+              "stars": 12047,
+              "version": "0.13.5"
+            },
+            {
+              "crate": "ureq",
+              "direct_deps": 21,
+              "downloads": 324815005,
+              "github": "algesten/ureq",
+              "license": "Apache-2.0",
+              "msrv": "n/a",
+              "open_issues": 50,
+              "stars": 2253,
+              "version": "3.6.0"
+            },
+            {
+              "crate": "hyper",
+              "direct_deps": 17,
+              "downloads": 1311703550,
+              "github": "hyperium/hyper",
+              "license": "MIT",
+              "msrv": "n/a",
+              "open_issues": 230,
+              "stars": 16604,
+              "version": "1.13.1"
+            },
+            {
+              "crate": "isahc",
+              "direct_deps": 12,
+              "downloads": 18931094,
+              "github": "sagebind/isahc",
+              "license": "MIT",
+              "msrv": "n/a",
+              "open_issues": 41,
+              "stars": 793,
+              "version": "2.0.2"
+            }
+          ],
+          "set": [
+            "reqwest",
+            "ureq",
+            "hyper",
+            "isahc"
+          ],
+          "source": "crates.io API + GitHub API + raw manifests",
+          "status": "ok"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.competitors",
+        "updated_at": "2026-12-23T01:48:58Z",
+        "ver": 1
       },
       "docs": {
         "data": {
@@ -79,12 +139,12 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.docs",
-        "updated_at": "2026-12-22T13:30:00Z",
+        "updated_at": "2026-12-23T01:48:58Z",
         "ver": 1
       },
       "git": {
         "data": {
-          "commits_90d": 50,
+          "commits_90d": 52,
           "contributors": 3,
           "last_commit_age_days": 0,
           "source": "git log/shortlog/tag",
@@ -93,7 +153,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.git",
-        "updated_at": "2026-12-22T13:30:00Z",
+        "updated_at": "2026-12-23T01:48:58Z",
         "ver": 1
       },
       "graph": {
@@ -136,7 +196,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.graph",
-        "updated_at": "2026-12-22T13:30:00Z",
+        "updated_at": "2026-12-23T01:48:58Z",
         "ver": 1
       },
       "platform": {
@@ -155,45 +215,51 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.platform",
-        "updated_at": "2026-12-22T13:30:00Z",
+        "updated_at": "2026-12-23T01:48:54Z",
         "ver": 1
       },
       "security": {
-        "advisories": [
-          {
-            "id": "RUSTSEC-2026-0523",
-            "package": "quinn-proto",
-            "title": "MAX_STREAM_DATA frame can open streams beyond the stream limit"
-          },
-          {
-            "id": "RUSTSEC-2026-0524",
-            "package": "quinn-proto",
-            "title": "Long Retry token can panic or exhaust memory in a QUIC client"
-          },
-          {
-            "id": "RUSTSEC-2026-0538",
-            "package": "quinn-udp",
-            "title": "Receive loop can spin after a truncated datagram"
-          },
-          {
-            "id": "RUSTSEC-2026-0649",
-            "package": "serde_json",
-            "title": "Deserializing RawValue from Map skips JSON validation"
-          },
-          {
-            "id": "RUSTSEC-2026-0650",
-            "package": "serde_json",
-            "title": "Parsing Value from untrusted input can overflow stack"
-          },
-          {
-            "id": "RUSTSEC-2026-0659",
-            "package": "serde_json",
-            "title": "Deserialization of `bool` in a map key can produce non-UTF-8 error message"
-          }
-        ],
-        "advisories_open": 6,
-        "source": "cargo audit (fetch-kit)",
-        "status": "ok"
+        "data": {
+          "advisories": [
+            {
+              "id": "RUSTSEC-2026-0523",
+              "package": "quinn-proto",
+              "title": "MAX_STREAM_DATA frame can open streams beyond the stream limit"
+            },
+            {
+              "id": "RUSTSEC-2026-0524",
+              "package": "quinn-proto",
+              "title": "Long Retry token can panic or exhaust memory in a QUIC client"
+            },
+            {
+              "id": "RUSTSEC-2026-0538",
+              "package": "quinn-udp",
+              "title": "Receive loop can spin after a truncated datagram"
+            },
+            {
+              "id": "RUSTSEC-2026-0649",
+              "package": "serde_json",
+              "title": "Deserializing RawValue from Map skips JSON validation"
+            },
+            {
+              "id": "RUSTSEC-2026-0650",
+              "package": "serde_json",
+              "title": "Parsing Value from untrusted input can overflow stack"
+            },
+            {
+              "id": "RUSTSEC-2026-0659",
+              "package": "serde_json",
+              "title": "Deserialization of `bool` in a map key can produce non-UTF-8 error message"
+            }
+          ],
+          "advisories_open": 6,
+          "source": "cargo audit (fetch-kit)",
+          "status": "ok"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.security",
+        "updated_at": "2026-12-23T01:48:54Z",
+        "ver": 1
       },
       "size": {
         "data": {
@@ -202,7 +268,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.size",
-        "updated_at": "2026-12-22T13:30:00Z",
+        "updated_at": "2026-12-23T01:48:58Z",
         "ver": 1
       }
     },
@@ -233,14 +299,14 @@
         "name": "ci.pass_rate.30d",
         "source": "https://github.com/WyattAu/fetch-kit/actions",
         "unit": "ratio",
-        "value": 0.638
+        "value": 0.6
       },
       {
         "label": "measured",
         "name": "ci.runs_completed.30d",
         "source": "https://github.com/WyattAu/fetch-kit/actions",
         "unit": "count",
-        "value": 58
+        "value": 60
       },
       {
         "label": "measured",
@@ -255,6 +321,6 @@
   },
   "fmt": "estate.data",
   "kind": "estate.metrics.snapshot",
-  "updated_at": "2026-12-22T13:30:00Z",
+  "updated_at": "2026-12-23T01:48:58Z",
   "ver": 1
 }
