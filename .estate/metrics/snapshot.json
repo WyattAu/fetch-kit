@@ -1,7 +1,7 @@
 {
   "data": {
-    "collected_at": "2026-12-23T01:35:32Z",
-    "commit": "cb511a3",
+    "collected_at": "2026-12-23T01:36:35Z",
+    "commit": "cef290b",
     "families": {
       "cargo": {
         "crate": "fetch-kit",
@@ -59,7 +59,7 @@
         "unregistered": 6
       },
       "git": {
-        "commits_90d": 47,
+        "commits_90d": 48,
         "contributors": 3,
         "last_commit_age_days": 0,
         "source": "git log/shortlog/tag",
@@ -207,6 +207,6 @@
   },
   "fmt": "estate.data",
   "kind": "estate.metrics.snapshot",
-  "updated_at": "2026-12-23T01:35:32Z",
+  "updated_at": "2026-12-23T01:36:35Z",
   "ver": 1
 }
