@@ -1,13 +1,13 @@
 {
   "data": {
-    "collected_at": "2026-12-23T05:42:56Z",
-    "commit": "5a0b4d0",
+    "collected_at": "2026-12-24T00:57:43Z",
+    "commit": "d88a7fd",
     "families": {
       "cargo": {
         "data": {
           "crate": "fetch-kit",
-          "downloads": 2558,
-          "downloads_recent": 2553,
+          "downloads": 2615,
+          "downloads_recent": 2610,
           "source": "https://crates.io/crates/fetch-kit",
           "status": "ok",
           "version_local": "0.2.4",
@@ -16,13 +16,13 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.cargo",
-        "updated_at": "2026-12-23T05:42:50Z",
+        "updated_at": "2026-12-24T00:57:30Z",
         "ver": 1
       },
       "ci": {
         "data": {
           "last_failure": {
-            "at": "2026-12-23T05:16:09Z",
+            "at": "2026-12-24T00:46:04Z",
             "workflow": "CI"
           },
           "pass_rate": 0.6,
@@ -35,7 +35,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.ci",
-        "updated_at": "2026-12-23T05:42:51Z",
+        "updated_at": "2026-12-24T00:57:32Z",
         "ver": 1
       },
       "code": {
@@ -52,7 +52,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.code",
-        "updated_at": "2026-12-23T05:42:53Z",
+        "updated_at": "2026-12-24T00:57:37Z",
         "ver": 1
       },
       "competitors": {
@@ -61,7 +61,7 @@
             {
               "crate": "fetch-kit",
               "direct_deps": 10,
-              "downloads": 2558,
+              "downloads": 2615,
               "github": "WyattAu/fetch-kit",
               "license": "MIT",
               "msrv": "n/a",
@@ -74,25 +74,25 @@
             {
               "crate": "reqwest",
               "direct_deps": 11,
-              "downloads": 1076689702,
+              "downloads": 1081608739,
               "github": "seanmonstar/reqwest",
               "license": "Apache-2.0",
               "msrv": "n/a",
               "no_std_support": false,
               "open_issues": 508,
-              "stars": 12047,
+              "stars": 12048,
               "version": "0.13.5",
               "wasm_support": true
             },
             {
               "crate": "ureq",
               "direct_deps": 21,
-              "downloads": 324815005,
+              "downloads": 326656518,
               "github": "algesten/ureq",
               "license": "Apache-2.0",
               "msrv": "n/a",
               "no_std_support": false,
-              "open_issues": 50,
+              "open_issues": 51,
               "stars": 2254,
               "version": "3.6.0",
               "wasm_support": false
@@ -100,20 +100,20 @@
             {
               "crate": "hyper",
               "direct_deps": 17,
-              "downloads": 1311703550,
+              "downloads": 1317210636,
               "github": "hyperium/hyper",
               "license": "MIT",
               "msrv": "n/a",
               "no_std_support": false,
-              "open_issues": 230,
-              "stars": 16605,
+              "open_issues": 231,
+              "stars": 16603,
               "version": "1.13.1",
               "wasm_support": false
             },
             {
               "crate": "isahc",
               "direct_deps": 12,
-              "downloads": 18931094,
+              "downloads": 18941308,
               "github": "sagebind/isahc",
               "license": "MIT",
               "msrv": "n/a",
@@ -135,7 +135,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.competitors",
-        "updated_at": "2026-12-23T05:42:55Z",
+        "updated_at": "2026-12-24T00:57:42Z",
         "ver": 1
       },
       "docs": {
@@ -149,12 +149,12 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.docs",
-        "updated_at": "2026-12-23T05:42:55Z",
+        "updated_at": "2026-12-24T00:57:42Z",
         "ver": 1
       },
       "git": {
         "data": {
-          "commits_90d": 55,
+          "commits_90d": 57,
           "contributors": 3,
           "last_commit_age_days": 0,
           "source": "git log/shortlog/tag",
@@ -163,7 +163,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.git",
-        "updated_at": "2026-12-23T05:42:55Z",
+        "updated_at": "2026-12-24T00:57:42Z",
         "ver": 1
       },
       "graph": {
@@ -206,7 +206,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.graph",
-        "updated_at": "2026-12-23T05:42:55Z",
+        "updated_at": "2026-12-24T00:57:42Z",
         "ver": 1
       },
       "platform": {
@@ -225,7 +225,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.platform",
-        "updated_at": "2026-12-23T05:42:53Z",
+        "updated_at": "2026-12-24T00:57:37Z",
         "ver": 1
       },
       "security": {
@@ -268,7 +268,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.security",
-        "updated_at": "2026-12-23T05:42:53Z",
+        "updated_at": "2026-12-24T00:57:37Z",
         "ver": 1
       },
       "size": {
@@ -278,7 +278,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.size",
-        "updated_at": "2026-12-23T05:42:55Z",
+        "updated_at": "2026-12-24T00:57:42Z",
         "ver": 1
       }
     },
@@ -467,7 +467,7 @@
         "name": "cargo.downloads",
         "source": "https://crates.io/crates/fetch-kit",
         "unit": "count",
-        "value": 2558
+        "value": 2615
       },
       {
         "label": "measured",
@@ -503,6 +503,6 @@
   },
   "fmt": "estate.data",
   "kind": "estate.metrics.snapshot",
-  "updated_at": "2026-12-23T05:42:56Z",
+  "updated_at": "2026-12-24T00:57:43Z",
   "ver": 1
 }
