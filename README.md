@@ -16,16 +16,14 @@ Resilient HTTP client for Rust: retry, circuit breaker, connection pooling, and 
 **Status** as of 2026-12-24
 <table><tr>
 <td valign="top">
-<b>Status</b>
-<sub>as of 2026-12-24</sub>
 <table>
 <tr><th>metric</th><th>value</th><th>Δ</th></tr>
-<tr><td>version.published</td><td>0.2.4</td><td></td></tr>
-<tr><td>cargo.downloads</td><td>2,615</td><td><sub>=</sub></td></tr>
-<tr><td>workspace.crate_count</td><td>1</td><td><sub>=</sub></td></tr>
-<tr><td>pass_rate.30d</td><td>60.0 %</td><td><sub>=</sub></td></tr>
-<tr><td>runs_completed.30d</td><td>60</td><td><sub>=</sub></td></tr>
-<tr><td>advisories.open</td><td>6</td><td><sub>=</sub></td></tr>
+<tr><td>cargo.version.published</td><td>0.2.4</td><td></td></tr>
+<tr><td>downloads</td><td>2,615</td><td><sub>=</sub></td></tr>
+<tr><td>crate_count</td><td>1</td><td><sub>=</sub></td></tr>
+<tr><td>ci.pass_rate.30d</td><td>60.0 %</td><td><sub>=</sub></td></tr>
+<tr><td>ci.runs_completed.30d</td><td>60</td><td><sub>=</sub></td></tr>
+<tr><td>security.advisories.open</td><td>6</td><td><sub>=</sub></td></tr>
 </table>
 </td>
 <td valign="top">
@@ -41,6 +39,7 @@ Resilient HTTP client for Rust: retry, circuit breaker, connection pooling, and 
 <details>
 <summary><b>Ecosystem comparison</b> (measured)</summary>
 
+
 | Crate | Version | Downloads | Stars | Issues | MSRV | Deps | wasm | no_std |
 |---|---|---|---|---|---|---|---|---|
 | fetch-kit | 0.2.4 | 2615 | 0 | 8 | n/a | 10 | false | false |
@@ -53,11 +52,7 @@ Resilient HTTP client for Rust: retry, circuit breaker, connection pooling, and 
 ```mermaid
 xychart-beta
     title "cargo.downloads"
-    x-axis [
-        "12-21",
-        "12-22",
-        "12-23"
-    ]
+    x-axis [12-21, 12-22, 12-23]
     y-axis 0 --> 2942
     line [2499, 2519, 2558, 2558, 2558, 2558, 2558, 2558]
 ```
@@ -65,17 +60,14 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "ci.pass_rate.30d"
-    x-axis [
-        "12-21",
-        "12-22",
-        "12-23"
-    ]
+    x-axis [12-21, 12-22, 12-23]
     y-axis 0 --> 1
     line [0.603, 0.6, 0.6, 0.621, 0.621, 0.644, 0.6, 0.6]
 ```
 
 <details>
 <summary><b>Ecosystem comparison</b> (measured)</summary>
+
 
 | Crate | Version | Downloads | Stars | Issues | MSRV | Deps | wasm | no_std |
 |---|---|---|---|---|---|---|---|---|
