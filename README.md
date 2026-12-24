@@ -51,22 +51,11 @@ Resilient HTTP client for Rust: retry, circuit breaker, connection pooling, and 
 </details>
 
 ```mermaid
----
-config:
-    xyChart:
-        width: 700
-        height: 300
----
 xychart-beta
     title "cargo.downloads"
     x-axis [
         "12-21",
         "12-22",
-        "12-23",
-        "12-23",
-        "12-23",
-        "12-23",
-        "12-23",
         "12-23"
     ]
     y-axis 0 --> 2942
@@ -74,22 +63,11 @@ xychart-beta
 ```
 
 ```mermaid
----
-config:
-    xyChart:
-        width: 700
-        height: 300
----
 xychart-beta
     title "ci.pass_rate.30d"
     x-axis [
         "12-21",
         "12-22",
-        "12-23",
-        "12-23",
-        "12-23",
-        "12-23",
-        "12-23",
         "12-23"
     ]
     y-axis 0 --> 1
