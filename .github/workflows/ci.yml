@@ -50,7 +50,7 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - name: Install estate-metrics (prebuilt)
         run: |
-          curl -fsSL -o em.tgz https://github.com/WyattAu/estate-metrics/releases/download/v0.1.0/metrics-cli-x86_64-unknown-linux-gnu.tar.gz
+          curl -fsSL -o em.tgz https://github.com/WyattAu/estate-metrics/releases/download/v0.1.1/metrics-cli-x86_64-unknown-linux-gnu.tar.gz
           tar xzf em.tgz
           ./estate-metrics --version
       - name: Render check
