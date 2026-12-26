@@ -21,9 +21,9 @@ Resilient HTTP client for Rust: retry, circuit breaker, connection pooling, and 
 <tr><td>cargo.version.published</td><td>0.2.4</td><td></td></tr>
 <tr><td>downloads</td><td>2,822</td><td><sub>↑</sub></td></tr>
 <tr><td>crate_count</td><td>1</td><td><sub>=</sub></td></tr>
-<tr><td>ci.pass_rate.30d</td><td>60.0 %</td><td><sub>↑</sub></td></tr>
-<tr><td>ci.runs_completed.30d</td><td>60</td><td><sub>=</sub></td></tr>
-<tr><td>security.advisories.open</td><td>6</td><td><sub>=</sub></td></tr>
+<tr><td>ci.pass_rate.30d</td><td>61.0 %</td><td><sub>=</sub></td></tr>
+<tr><td>ci.runs_completed.30d</td><td>59</td><td><sub>=</sub></td></tr>
+<tr><td>security.advisories.open</td><td>0</td><td><sub>=</sub></td></tr>
 </table>
 </td>
 <td valign="top">
@@ -43,8 +43,8 @@ Resilient HTTP client for Rust: retry, circuit breaker, connection pooling, and 
 | Crate | Version | Downloads | Stars | Issues | MSRV | Deps | wasm | no_std |
 |---|---|---|---|---|---|---|---|---|
 | fetch-kit | 0.2.4 | 2822 | 0 | 8 | n/a | 10 | false | false |
-| reqwest | 0.13.5 | 1090910838 | 12049 | 507 | n/a | 11 | true | false |
-| ureq | 3.6.0 | 330418029 | 2254 | 52 | n/a | 21 | false | false |
+| reqwest | 0.13.5 | 1090910838 | 12050 | 507 | n/a | 11 | true | false |
+| ureq | 3.6.0 | 330418029 | 2254 | 51 | n/a | 21 | false | false |
 | hyper | 1.13.1 | 1327992838 | 16604 | 232 | n/a | 17 | false | false |
 | isahc | 2.0.2 | 18960674 | 793 | 41 | n/a | 12 | false | false |
 </details>
@@ -53,8 +53,8 @@ Resilient HTTP client for Rust: retry, circuit breaker, connection pooling, and 
 xychart-beta
     title "cargo.downloads"
     x-axis [12-21, 12-22, 12-23, 12-24, 12-25, 12-26]
-    y-axis 0 --> 3238
-    line [2499, 2519, 2558, 2558, 2558, 2558, 2558, 2558, 2615, 2744, 2815]
+    y-axis 0 --> 3246
+    line [2499, 2519, 2558, 2558, 2558, 2558, 2558, 2558, 2615, 2744, 2815, 2822]
 ```
 
 ```mermaid
@@ -62,7 +62,7 @@ xychart-beta
     title "ci.pass_rate.30d"
     x-axis [12-21, 12-22, 12-23, 12-24, 12-25, 12-26]
     y-axis 0 --> 1
-    line [0.603, 0.6, 0.6, 0.621, 0.621, 0.644, 0.6, 0.6, 0.6, 0.583, 0.6]
+    line [0.603, 0.6, 0.6, 0.621, 0.621, 0.644, 0.6, 0.6, 0.6, 0.583, 0.6, 0.6]
 ```
 
 <details>
@@ -72,8 +72,8 @@ xychart-beta
 | Crate | Version | Downloads | Stars | Issues | MSRV | Deps | wasm | no_std |
 |---|---|---|---|---|---|---|---|---|
 | fetch-kit | 0.2.4 | 2822 | 0 | 8 | n/a | 10 | false | false |
-| reqwest | 0.13.5 | 1090910838 | 12049 | 507 | n/a | 11 | true | false |
-| ureq | 3.6.0 | 330418029 | 2254 | 52 | n/a | 21 | false | false |
+| reqwest | 0.13.5 | 1090910838 | 12050 | 507 | n/a | 11 | true | false |
+| ureq | 3.6.0 | 330418029 | 2254 | 51 | n/a | 21 | false | false |
 | hyper | 1.13.1 | 1327992838 | 16604 | 232 | n/a | 17 | false | false |
 | isahc | 2.0.2 | 18960674 | 793 | 41 | n/a | 12 | false | false |
 </details>
