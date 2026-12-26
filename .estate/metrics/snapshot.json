@@ -1,13 +1,13 @@
 {
   "data": {
-    "collected_at": "2026-12-26T17:12:07Z",
-    "commit": "45f1fe4",
+    "collected_at": "2026-12-26T20:11:06Z",
+    "commit": "16980f4",
     "families": {
       "cargo": {
         "data": {
           "crate": "fetch-kit",
-          "downloads": 2822,
-          "downloads_recent": 2817,
+          "downloads": 2843,
+          "downloads_recent": 2838,
           "source": "https://crates.io/crates/fetch-kit",
           "status": "ok",
           "version_local": "0.2.4",
@@ -16,18 +16,18 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.cargo",
-        "updated_at": "2026-12-26T17:11:57Z",
+        "updated_at": "2026-12-26T20:10:57Z",
         "ver": 1
       },
       "ci": {
         "data": {
           "last_failure": {
-            "at": "2026-12-26T13:04:34Z",
+            "at": "2026-12-26T17:12:17Z",
             "workflow": "CI"
           },
-          "pass_rate": 0.61,
+          "pass_rate": 0.6,
           "repo": "WyattAu/fetch-kit",
-          "runs_completed": 59,
+          "runs_completed": 60,
           "runs_success": 36,
           "source": "https://github.com/WyattAu/fetch-kit/actions",
           "status": "ok",
@@ -35,7 +35,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.ci",
-        "updated_at": "2026-12-26T17:11:58Z",
+        "updated_at": "2026-12-26T20:10:59Z",
         "ver": 1
       },
       "code": {
@@ -52,7 +52,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.code",
-        "updated_at": "2026-12-26T17:12:00Z",
+        "updated_at": "2026-12-26T20:11:00Z",
         "ver": 1
       },
       "competitors": {
@@ -61,7 +61,7 @@
             {
               "crate": "fetch-kit",
               "direct_deps": 10,
-              "downloads": 2822,
+              "downloads": 2843,
               "github": "WyattAu/fetch-kit",
               "license": "MIT",
               "msrv": "n/a",
@@ -74,7 +74,7 @@
             {
               "crate": "reqwest",
               "direct_deps": 11,
-              "downloads": 1090910838,
+              "downloads": 1091699862,
               "github": "seanmonstar/reqwest",
               "license": "Apache-2.0",
               "msrv": "n/a",
@@ -87,12 +87,12 @@
             {
               "crate": "ureq",
               "direct_deps": 21,
-              "downloads": 330418029,
+              "downloads": 330746965,
               "github": "algesten/ureq",
               "license": "Apache-2.0",
               "msrv": "n/a",
               "no_std_support": false,
-              "open_issues": 51,
+              "open_issues": 47,
               "stars": 2254,
               "version": "3.6.0",
               "wasm_support": false
@@ -100,20 +100,20 @@
             {
               "crate": "hyper",
               "direct_deps": 17,
-              "downloads": 1327992838,
+              "downloads": 1328928156,
               "github": "hyperium/hyper",
               "license": "MIT",
               "msrv": "n/a",
               "no_std_support": false,
               "open_issues": 232,
-              "stars": 16604,
+              "stars": 16612,
               "version": "1.13.1",
               "wasm_support": false
             },
             {
               "crate": "isahc",
               "direct_deps": 12,
-              "downloads": 18960674,
+              "downloads": 18962322,
               "github": "sagebind/isahc",
               "license": "MIT",
               "msrv": "n/a",
@@ -135,7 +135,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.competitors",
-        "updated_at": "2026-12-26T17:12:06Z",
+        "updated_at": "2026-12-26T20:11:06Z",
         "ver": 1
       },
       "docs": {
@@ -149,12 +149,12 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.docs",
-        "updated_at": "2026-12-26T17:12:06Z",
+        "updated_at": "2026-12-26T20:11:06Z",
         "ver": 1
       },
       "git": {
         "data": {
-          "commits_90d": 68,
+          "commits_90d": 69,
           "contributors": 3,
           "last_commit_age_days": 0,
           "source": "git log/shortlog/tag",
@@ -163,7 +163,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.git",
-        "updated_at": "2026-12-26T17:12:06Z",
+        "updated_at": "2026-12-26T20:11:06Z",
         "ver": 1
       },
       "graph": {
@@ -206,7 +206,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.graph",
-        "updated_at": "2026-12-26T17:12:06Z",
+        "updated_at": "2026-12-26T20:11:06Z",
         "ver": 1
       },
       "platform": {
@@ -225,7 +225,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.platform",
-        "updated_at": "2026-12-26T17:12:00Z",
+        "updated_at": "2026-12-26T20:11:00Z",
         "ver": 1
       },
       "security": {
@@ -237,7 +237,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.security",
-        "updated_at": "2026-12-26T17:12:00Z",
+        "updated_at": "2026-12-26T20:11:00Z",
         "ver": 1
       },
       "size": {
@@ -247,7 +247,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.size",
-        "updated_at": "2026-12-26T17:12:06Z",
+        "updated_at": "2026-12-26T20:11:06Z",
         "ver": 1
       }
     },
@@ -516,7 +516,7 @@
         "name": "cargo.downloads",
         "source": "https://crates.io/crates/fetch-kit",
         "unit": "count",
-        "value": 2822
+        "value": 2843
       },
       {
         "label": "measured",
@@ -530,14 +530,14 @@
         "name": "ci.pass_rate.30d",
         "source": "https://github.com/WyattAu/fetch-kit/actions",
         "unit": "ratio",
-        "value": 0.61
+        "value": 0.6
       },
       {
         "label": "measured",
         "name": "ci.runs_completed.30d",
         "source": "https://github.com/WyattAu/fetch-kit/actions",
         "unit": "count",
-        "value": 59
+        "value": 60
       },
       {
         "label": "measured",
@@ -552,6 +552,6 @@
   },
   "fmt": "estate.data",
   "kind": "estate.metrics.snapshot",
-  "updated_at": "2026-12-26T17:12:07Z",
+  "updated_at": "2026-12-26T20:11:06Z",
   "ver": 1
 }
