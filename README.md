@@ -19,11 +19,26 @@ Resilient HTTP client for Rust: retry, circuit breaker, connection pooling, and 
 <table>
 <tr><th>metric</th><th>value</th><th>Δ</th></tr>
 <tr><td>cargo.version.published</td><td>0.2.4</td><td></td></tr>
-<tr><td>downloads</td><td>2,843</td><td><sub>↑</sub></td></tr>
-<tr><td>crate_count</td><td>1</td><td><sub>=</sub></td></tr>
-<tr><td>ci.pass_rate.30d</td><td>60.0 %</td><td><sub>=</sub></td></tr>
-<tr><td>ci.runs_completed.30d</td><td>60</td><td><sub>=</sub></td></tr>
-<tr><td>security.advisories.open</td><td>0</td><td><sub>=</sub></td></tr>
+<tr><td>downloads</td><td>2,843</td><td></td></tr>
+<tr><td>crate_count</td><td>1</td><td></td></tr>
+<tr><td>ci.pass_rate.30d</td><td>60.0 %</td><td></td></tr>
+<tr><td>ci.runs_completed.30d</td><td>60</td><td></td></tr>
+<tr><td>security.advisories.open</td><td>0</td><td></td></tr>
+<tr><td>bench.client-build.p50</td><td>2.838618294117647</td><td></td></tr>
+<tr><td>bench.client-build.p95</td><td>3.434429117647059</td><td></td></tr>
+<tr><td>bench.client-build.p99</td><td>3.674971117647059</td><td></td></tr>
+<tr><td>bench.client-build-with-base-url.p50</td><td>2.7334538823529413</td><td></td></tr>
+<tr><td>bench.client-build-with-base-url.p95</td><td>3.0768402352941178</td><td></td></tr>
+<tr><td>bench.client-build-with-base-url.p99</td><td>3.161896764705882</td><td></td></tr>
+<tr><td>bench.client-builder-chaining.p50</td><td>2.780030466666666</td><td></td></tr>
+<tr><td>bench.client-builder-chaining.p95</td><td>4.2172862</td><td></td></tr>
+<tr><td>bench.client-builder-chaining.p99</td><td>4.591896733333334</td><td></td></tr>
+<tr><td>bench.client-builder-default.p50</td><td>0.00011426234957824484</td><td></td></tr>
+<tr><td>bench.client-builder-default.p95</td><td>0.000151934905503873</td><td></td></tr>
+<tr><td>bench.client-builder-default.p99</td><td>0.00016145370161938668</td><td></td></tr>
+<tr><td>bench.client-builder-with-options.p50</td><td>0.00015263328536928113</td><td></td></tr>
+<tr><td>bench.client-builder-with-options.p95</td><td>0.0001952603627597001</td><td></td></tr>
+<tr><td>bench.client-builder-with-options.p99</td><td>0.00022367686072428163</td><td></td></tr>
 </table>
 </td>
 <td valign="top">
@@ -43,27 +58,19 @@ Resilient HTTP client for Rust: retry, circuit breaker, connection pooling, and 
 | Crate | Version | Downloads | Stars | Issues | MSRV | Deps | wasm | no_std |
 |---|---|---|---|---|---|---|---|---|
 | fetch-kit | 0.2.4 | 2843 | 0 | 8 | n/a | 10 | false | false |
-| reqwest | 0.13.5 | 1091699862 | 12050 | 507 | n/a | 11 | true | false |
-| ureq | 3.6.0 | 330746965 | 2254 | 47 | n/a | 21 | false | false |
-| hyper | 1.13.1 | 1328928156 | 16612 | 232 | n/a | 17 | false | false |
-| isahc | 2.0.2 | 18962322 | 793 | 41 | n/a | 12 | false | false |
 </details>
 
-```mermaid
-xychart-beta
-    title "cargo.downloads"
-    x-axis [12-21, 12-22, 12-23, 12-24, 12-25, 12-26]
-    y-axis 0 --> 3246
-    line [2499, 2519, 2558, 2558, 2558, 2558, 2558, 2558, 2615, 2744, 2815, 2822]
-```
+<details>
+<summary><b>Benchmarks</b> (p50 / p95 / p99, ms per iter)</summary>
 
-```mermaid
-xychart-beta
-    title "ci.pass_rate.30d"
-    x-axis [12-21, 12-22, 12-23, 12-24, 12-25, 12-26]
-    y-axis 0 --> 1
-    line [0.603, 0.6, 0.6, 0.621, 0.621, 0.644, 0.6, 0.6, 0.6, 0.583, 0.6, 0.6]
-```
+| Bench | p50 | p95 | p99 | p99.9 | mean | samples |
+|---|---|---|---|---|---|---|
+| client-build | 2.838618 | 3.434429 | 3.674971 | 3.805464 | 2.975104 | 100 |
+| client-build-with-base-url | 2.733454 | 3.076840 | 3.161897 | 3.699825 | 2.790993 | 100 |
+| client-builder-chaining | 2.780030 | 4.217286 | 4.591897 | 5.352859 | 3.043020 | 100 |
+| client-builder-default | 0.000114 | 0.000152 | 0.000161 | 0.000169 | 0.000118 | 100 |
+| client-builder-with-options | 0.000153 | 0.000195 | 0.000224 | 0.000230 | 0.000162 | 100 |
+</details>
 
 <details>
 <summary><b>Ecosystem comparison</b> (measured)</summary>
@@ -72,10 +79,6 @@ xychart-beta
 | Crate | Version | Downloads | Stars | Issues | MSRV | Deps | wasm | no_std |
 |---|---|---|---|---|---|---|---|---|
 | fetch-kit | 0.2.4 | 2843 | 0 | 8 | n/a | 10 | false | false |
-| reqwest | 0.13.5 | 1091699862 | 12050 | 507 | n/a | 11 | true | false |
-| ureq | 3.6.0 | 330746965 | 2254 | 47 | n/a | 21 | false | false |
-| hyper | 1.13.1 | 1328928156 | 16612 | 232 | n/a | 17 | false | false |
-| isahc | 2.0.2 | 18962322 | 793 | 41 | n/a | 12 | false | false |
 </details>
 <!-- estate-metrics managed: end -->
 

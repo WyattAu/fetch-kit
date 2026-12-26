@@ -1,8 +1,70 @@
 {
   "data": {
-    "collected_at": "2026-12-26T20:11:06Z",
-    "commit": "16980f4",
+    "collected_at": "2026-12-26T20:52:54Z",
+    "commit": "9c8e7e3",
     "families": {
+      "bench": {
+        "data": {
+          "benches": [
+            {
+              "mean_ms": 2.9751039594117645,
+              "name": "client-build",
+              "p50_ms": 2.8386182941176474,
+              "p90_ms": 3.3718161176470587,
+              "p95_ms": 3.434429117647059,
+              "p999_ms": 3.8054639411764706,
+              "p99_ms": 3.674971117647059,
+              "samples": 100
+            },
+            {
+              "mean_ms": 2.790992551176471,
+              "name": "client-build-with-base-url",
+              "p50_ms": 2.7334538823529413,
+              "p90_ms": 3.028379529411765,
+              "p95_ms": 3.0768402352941178,
+              "p999_ms": 3.6998246470588234,
+              "p99_ms": 3.161896764705882,
+              "samples": 100
+            },
+            {
+              "mean_ms": 3.0430196319999996,
+              "name": "client-builder-chaining",
+              "p50_ms": 2.7800304666666666,
+              "p90_ms": 3.8360996666666667,
+              "p95_ms": 4.2172862,
+              "p999_ms": 5.352859466666667,
+              "p99_ms": 4.591896733333334,
+              "samples": 100
+            },
+            {
+              "mean_ms": 0.00011766782568896471,
+              "name": "client-builder-default",
+              "p50_ms": 0.00011426234957824484,
+              "p90_ms": 0.00013173155872495484,
+              "p95_ms": 0.000151934905503873,
+              "p999_ms": 0.00016873605145285403,
+              "p99_ms": 0.00016145370161938668,
+              "samples": 100
+            },
+            {
+              "mean_ms": 0.00016180767153942395,
+              "name": "client-builder-with-options",
+              "p50_ms": 0.00015263328536928113,
+              "p90_ms": 0.00018665360487718678,
+              "p95_ms": 0.0001952603627597001,
+              "p999_ms": 0.00023006079401543264,
+              "p99_ms": 0.00022367686072428163,
+              "samples": 100
+            }
+          ],
+          "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+          "status": "ok"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.bench",
+        "updated_at": "2026-12-26T20:52:52Z",
+        "ver": 1
+      },
       "cargo": {
         "data": {
           "crate": "fetch-kit",
@@ -16,13 +78,13 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.cargo",
-        "updated_at": "2026-12-26T20:10:57Z",
+        "updated_at": "2026-12-26T20:52:48Z",
         "ver": 1
       },
       "ci": {
         "data": {
           "last_failure": {
-            "at": "2026-12-26T17:12:17Z",
+            "at": "2026-12-26T20:14:10Z",
             "workflow": "CI"
           },
           "pass_rate": 0.6,
@@ -35,7 +97,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.ci",
-        "updated_at": "2026-12-26T20:10:59Z",
+        "updated_at": "2026-12-26T20:52:49Z",
         "ver": 1
       },
       "code": {
@@ -52,7 +114,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.code",
-        "updated_at": "2026-12-26T20:11:00Z",
+        "updated_at": "2026-12-26T20:52:51Z",
         "ver": 1
       },
       "competitors": {
@@ -70,72 +132,15 @@
               "stars": 0,
               "version": "0.2.4",
               "wasm_support": false
-            },
-            {
-              "crate": "reqwest",
-              "direct_deps": 11,
-              "downloads": 1091699862,
-              "github": "seanmonstar/reqwest",
-              "license": "Apache-2.0",
-              "msrv": "n/a",
-              "no_std_support": false,
-              "open_issues": 507,
-              "stars": 12050,
-              "version": "0.13.5",
-              "wasm_support": true
-            },
-            {
-              "crate": "ureq",
-              "direct_deps": 21,
-              "downloads": 330746965,
-              "github": "algesten/ureq",
-              "license": "Apache-2.0",
-              "msrv": "n/a",
-              "no_std_support": false,
-              "open_issues": 47,
-              "stars": 2254,
-              "version": "3.6.0",
-              "wasm_support": false
-            },
-            {
-              "crate": "hyper",
-              "direct_deps": 17,
-              "downloads": 1328928156,
-              "github": "hyperium/hyper",
-              "license": "MIT",
-              "msrv": "n/a",
-              "no_std_support": false,
-              "open_issues": 232,
-              "stars": 16612,
-              "version": "1.13.1",
-              "wasm_support": false
-            },
-            {
-              "crate": "isahc",
-              "direct_deps": 12,
-              "downloads": 18962322,
-              "github": "sagebind/isahc",
-              "license": "MIT",
-              "msrv": "n/a",
-              "no_std_support": false,
-              "open_issues": 41,
-              "stars": 793,
-              "version": "2.0.2",
-              "wasm_support": false
             }
           ],
-          "set": [
-            "reqwest",
-            "ureq",
-            "hyper",
-            "isahc"
-          ],
+          "set": [],
           "source": "crates.io API + GitHub API + raw manifests",
           "status": "ok"
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.competitors",
-        "updated_at": "2026-12-26T20:11:06Z",
+        "updated_at": "2026-12-26T20:52:52Z",
         "ver": 1
       },
       "docs": {
@@ -149,12 +154,12 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.docs",
-        "updated_at": "2026-12-26T20:11:06Z",
+        "updated_at": "2026-12-26T20:52:52Z",
         "ver": 1
       },
       "git": {
         "data": {
-          "commits_90d": 69,
+          "commits_90d": 70,
           "contributors": 3,
           "last_commit_age_days": 0,
           "source": "git log/shortlog/tag",
@@ -163,7 +168,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.git",
-        "updated_at": "2026-12-26T20:11:06Z",
+        "updated_at": "2026-12-26T20:52:52Z",
         "ver": 1
       },
       "graph": {
@@ -206,7 +211,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.graph",
-        "updated_at": "2026-12-26T20:11:06Z",
+        "updated_at": "2026-12-26T20:52:52Z",
         "ver": 1
       },
       "platform": {
@@ -225,284 +230,38 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.platform",
-        "updated_at": "2026-12-26T20:11:00Z",
+        "updated_at": "2026-12-26T20:52:51Z",
         "ver": 1
       },
       "security": {
         "data": {
           "advisories": [],
           "advisories_open": 0,
-          "source": "cargo audit (fetch-kit)",
+          "source": "cargo audit (.)",
           "status": "ok"
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.security",
-        "updated_at": "2026-12-26T20:11:00Z",
+        "updated_at": "2026-12-26T20:52:51Z",
         "ver": 1
       },
       "size": {
         "data": {
-          "dir": "/home/wyatt/dev/src/github.com/WyattAu/fetch-kit/target/release",
-          "status": "not-built"
+          "artifacts": 3,
+          "dir": "./target/release",
+          "largest_bytes": 0,
+          "largest_name": "",
+          "source": "artifact stat (existing build output)",
+          "status": "ok",
+          "total_bytes": 0
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.size",
-        "updated_at": "2026-12-26T20:11:06Z",
+        "updated_at": "2026-12-26T20:52:52Z",
         "ver": 1
       }
     },
-    "history": {
-      "cargo.downloads": [
-        {
-          "ts": "2026-12-21T09:33:29Z",
-          "value": 2499.0
-        },
-        {
-          "ts": "2026-12-22T05:11:51Z",
-          "value": 2519.0
-        },
-        {
-          "ts": "2026-12-23T01:34:34Z",
-          "value": 2558.0
-        },
-        {
-          "ts": "2026-12-23T01:35:32Z",
-          "value": 2558.0
-        },
-        {
-          "ts": "2026-12-23T01:36:35Z",
-          "value": 2558.0
-        },
-        {
-          "ts": "2026-12-23T01:38:57Z",
-          "value": 2558.0
-        },
-        {
-          "ts": "2026-12-23T05:00:12Z",
-          "value": 2558.0
-        },
-        {
-          "ts": "2026-12-23T05:14:06Z",
-          "value": 2558.0
-        },
-        {
-          "ts": "2026-12-24T05:00:15Z",
-          "value": 2615.0
-        },
-        {
-          "ts": "2026-12-25T05:00:21Z",
-          "value": 2744.0
-        },
-        {
-          "ts": "2026-12-26T05:00:10Z",
-          "value": 2815.0
-        },
-        {
-          "ts": "2026-12-26T13:02:45Z",
-          "value": 2822.0
-        }
-      ],
-      "ci.pass_rate.30d": [
-        {
-          "ts": "2026-12-21T09:33:29Z",
-          "value": 0.603
-        },
-        {
-          "ts": "2026-12-22T05:11:51Z",
-          "value": 0.6
-        },
-        {
-          "ts": "2026-12-23T01:34:34Z",
-          "value": 0.6
-        },
-        {
-          "ts": "2026-12-23T01:35:32Z",
-          "value": 0.621
-        },
-        {
-          "ts": "2026-12-23T01:36:35Z",
-          "value": 0.621
-        },
-        {
-          "ts": "2026-12-23T01:38:57Z",
-          "value": 0.644
-        },
-        {
-          "ts": "2026-12-23T05:00:12Z",
-          "value": 0.6
-        },
-        {
-          "ts": "2026-12-23T05:14:06Z",
-          "value": 0.6
-        },
-        {
-          "ts": "2026-12-24T05:00:15Z",
-          "value": 0.6
-        },
-        {
-          "ts": "2026-12-25T05:00:21Z",
-          "value": 0.583
-        },
-        {
-          "ts": "2026-12-26T05:00:10Z",
-          "value": 0.6
-        },
-        {
-          "ts": "2026-12-26T13:02:45Z",
-          "value": 0.6
-        }
-      ],
-      "ci.runs_completed.30d": [
-        {
-          "ts": "2026-12-21T09:33:29Z",
-          "value": 58.0
-        },
-        {
-          "ts": "2026-12-22T05:11:51Z",
-          "value": 60.0
-        },
-        {
-          "ts": "2026-12-23T01:34:34Z",
-          "value": 60.0
-        },
-        {
-          "ts": "2026-12-23T01:35:32Z",
-          "value": 58.0
-        },
-        {
-          "ts": "2026-12-23T01:36:35Z",
-          "value": 58.0
-        },
-        {
-          "ts": "2026-12-23T01:38:57Z",
-          "value": 59.0
-        },
-        {
-          "ts": "2026-12-23T05:00:12Z",
-          "value": 60.0
-        },
-        {
-          "ts": "2026-12-23T05:14:06Z",
-          "value": 60.0
-        },
-        {
-          "ts": "2026-12-24T05:00:15Z",
-          "value": 60.0
-        },
-        {
-          "ts": "2026-12-25T05:00:21Z",
-          "value": 60.0
-        },
-        {
-          "ts": "2026-12-26T05:00:10Z",
-          "value": 60.0
-        },
-        {
-          "ts": "2026-12-26T13:02:45Z",
-          "value": 60.0
-        }
-      ],
-      "security.advisories.open": [
-        {
-          "ts": "2026-12-21T09:33:29Z",
-          "value": 6.0
-        },
-        {
-          "ts": "2026-12-22T05:11:51Z",
-          "value": 6.0
-        },
-        {
-          "ts": "2026-12-23T01:34:34Z",
-          "value": 6.0
-        },
-        {
-          "ts": "2026-12-23T01:35:32Z",
-          "value": 6.0
-        },
-        {
-          "ts": "2026-12-23T01:36:35Z",
-          "value": 6.0
-        },
-        {
-          "ts": "2026-12-23T01:38:57Z",
-          "value": 6.0
-        },
-        {
-          "ts": "2026-12-23T05:00:12Z",
-          "value": 6.0
-        },
-        {
-          "ts": "2026-12-23T05:14:06Z",
-          "value": 6.0
-        },
-        {
-          "ts": "2026-12-24T05:00:15Z",
-          "value": 6.0
-        },
-        {
-          "ts": "2026-12-25T05:00:21Z",
-          "value": 6.0
-        },
-        {
-          "ts": "2026-12-26T05:00:10Z",
-          "value": 6.0
-        },
-        {
-          "ts": "2026-12-26T13:02:45Z",
-          "value": 6.0
-        }
-      ],
-      "workspace.crate_count": [
-        {
-          "ts": "2026-12-21T09:33:29Z",
-          "value": 1.0
-        },
-        {
-          "ts": "2026-12-22T05:11:51Z",
-          "value": 1.0
-        },
-        {
-          "ts": "2026-12-23T01:34:34Z",
-          "value": 1.0
-        },
-        {
-          "ts": "2026-12-23T01:35:32Z",
-          "value": 1.0
-        },
-        {
-          "ts": "2026-12-23T01:36:35Z",
-          "value": 1.0
-        },
-        {
-          "ts": "2026-12-23T01:38:57Z",
-          "value": 1.0
-        },
-        {
-          "ts": "2026-12-23T05:00:12Z",
-          "value": 1.0
-        },
-        {
-          "ts": "2026-12-23T05:14:06Z",
-          "value": 1.0
-        },
-        {
-          "ts": "2026-12-24T05:00:15Z",
-          "value": 1.0
-        },
-        {
-          "ts": "2026-12-25T05:00:21Z",
-          "value": 1.0
-        },
-        {
-          "ts": "2026-12-26T05:00:10Z",
-          "value": 1.0
-        },
-        {
-          "ts": "2026-12-26T13:02:45Z",
-          "value": 1.0
-        }
-      ]
-    },
+    "history": {},
     "metrics": [
       {
         "label": "measured",
@@ -545,13 +304,118 @@
         "source": "cargo audit",
         "unit": "count",
         "value": 0
+      },
+      {
+        "label": "measured",
+        "name": "bench.client-build.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 2.8386182941176474
+      },
+      {
+        "label": "measured",
+        "name": "bench.client-build.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 3.434429117647059
+      },
+      {
+        "label": "measured",
+        "name": "bench.client-build.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 3.674971117647059
+      },
+      {
+        "label": "measured",
+        "name": "bench.client-build-with-base-url.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 2.7334538823529413
+      },
+      {
+        "label": "measured",
+        "name": "bench.client-build-with-base-url.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 3.0768402352941178
+      },
+      {
+        "label": "measured",
+        "name": "bench.client-build-with-base-url.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 3.161896764705882
+      },
+      {
+        "label": "measured",
+        "name": "bench.client-builder-chaining.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 2.7800304666666666
+      },
+      {
+        "label": "measured",
+        "name": "bench.client-builder-chaining.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 4.2172862
+      },
+      {
+        "label": "measured",
+        "name": "bench.client-builder-chaining.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 4.591896733333334
+      },
+      {
+        "label": "measured",
+        "name": "bench.client-builder-default.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.00011426234957824484
+      },
+      {
+        "label": "measured",
+        "name": "bench.client-builder-default.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.000151934905503873
+      },
+      {
+        "label": "measured",
+        "name": "bench.client-builder-default.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.00016145370161938668
+      },
+      {
+        "label": "measured",
+        "name": "bench.client-builder-with-options.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.00015263328536928113
+      },
+      {
+        "label": "measured",
+        "name": "bench.client-builder-with-options.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.0001952603627597001
+      },
+      {
+        "label": "measured",
+        "name": "bench.client-builder-with-options.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.00022367686072428163
       }
     ],
-    "repo": "fetch-kit",
+    "repo": ".",
     "repo_slug": "WyattAu/fetch-kit"
   },
   "fmt": "estate.data",
   "kind": "estate.metrics.snapshot",
-  "updated_at": "2026-12-26T20:11:06Z",
+  "updated_at": "2026-12-26T20:52:54Z",
   "ver": 1
 }
