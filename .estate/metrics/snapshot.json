@@ -1,75 +1,24 @@
 {
   "data": {
-    "collected_at": "2026-12-27T05:07:36Z",
-    "commit": "d744447",
+    "collected_at": "2026-12-28T05:00:20Z",
+    "commit": "c75842b",
     "families": {
       "bench": {
         "data": {
-          "benches": [
-            {
-              "mean_ms": 2.9751039594117645,
-              "name": "client-build",
-              "p50_ms": 2.8386182941176474,
-              "p90_ms": 3.3718161176470587,
-              "p95_ms": 3.434429117647059,
-              "p999_ms": 3.8054639411764706,
-              "p99_ms": 3.674971117647059,
-              "samples": 100
-            },
-            {
-              "mean_ms": 2.790992551176471,
-              "name": "client-build-with-base-url",
-              "p50_ms": 2.7334538823529413,
-              "p90_ms": 3.028379529411765,
-              "p95_ms": 3.0768402352941178,
-              "p999_ms": 3.6998246470588234,
-              "p99_ms": 3.161896764705882,
-              "samples": 100
-            },
-            {
-              "mean_ms": 3.0430196319999996,
-              "name": "client-builder-chaining",
-              "p50_ms": 2.7800304666666666,
-              "p90_ms": 3.8360996666666667,
-              "p95_ms": 4.2172862,
-              "p999_ms": 5.352859466666667,
-              "p99_ms": 4.591896733333334,
-              "samples": 100
-            },
-            {
-              "mean_ms": 0.00011766782568896471,
-              "name": "client-builder-default",
-              "p50_ms": 0.00011426234957824484,
-              "p90_ms": 0.00013173155872495484,
-              "p95_ms": 0.000151934905503873,
-              "p999_ms": 0.00016873605145285403,
-              "p99_ms": 0.00016145370161938668,
-              "samples": 100
-            },
-            {
-              "mean_ms": 0.00016180767153942395,
-              "name": "client-builder-with-options",
-              "p50_ms": 0.00015263328536928113,
-              "p90_ms": 0.00018665360487718678,
-              "p95_ms": 0.0001952603627597001,
-              "p999_ms": 0.00023006079401543264,
-              "p99_ms": 0.00022367686072428163,
-              "samples": 100
-            }
-          ],
-          "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
-          "status": "ok"
+          "dir": "/home/wyatt/dev/src/github.com/WyattAu/fetch-kit/target/criterion",
+          "source": "target/criterion (existing bench output)",
+          "status": "no-benches"
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.bench",
-        "updated_at": "2026-12-27T05:07:25Z",
+        "updated_at": "2026-12-28T05:00:15Z",
         "ver": 1
       },
       "cargo": {
         "data": {
           "crate": "fetch-kit",
-          "downloads": 2862,
-          "downloads_recent": 2857,
+          "downloads": 2936,
+          "downloads_recent": 2931,
           "source": "https://crates.io/crates/fetch-kit",
           "status": "ok",
           "version_local": "0.2.4",
@@ -78,26 +27,26 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.cargo",
-        "updated_at": "2026-12-27T05:07:21Z",
+        "updated_at": "2026-12-28T05:00:04Z",
         "ver": 1
       },
       "ci": {
         "data": {
           "last_failure": {
-            "at": "2026-12-26T20:52:58Z",
+            "at": "2026-12-27T05:32:07Z",
             "workflow": "CI"
           },
-          "pass_rate": 0.603,
+          "pass_rate": 0.6,
           "repo": "WyattAu/fetch-kit",
-          "runs_completed": 58,
-          "runs_success": 35,
+          "runs_completed": 60,
+          "runs_success": 36,
           "source": "https://github.com/WyattAu/fetch-kit/actions",
           "status": "ok",
           "window_days": 30
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.ci",
-        "updated_at": "2026-12-27T05:07:22Z",
+        "updated_at": "2026-12-28T05:00:06Z",
         "ver": 1
       },
       "code": {
@@ -114,7 +63,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.code",
-        "updated_at": "2026-12-27T05:07:24Z",
+        "updated_at": "2026-12-28T05:00:08Z",
         "ver": 1
       },
       "competitors": {
@@ -123,22 +72,81 @@
             {
               "crate": "fetch-kit",
               "direct_deps": 10,
-              "downloads": 2862,
-              "gh_error": "gh: https://api.github.com/repos/WyattAu/fetch-kit: status code 403",
+              "downloads": 2936,
               "github": "WyattAu/fetch-kit",
+              "license": "MIT",
               "msrv": "n/a",
               "no_std_support": false,
+              "open_issues": 8,
+              "stars": 0,
               "version": "0.2.4",
+              "wasm_support": false
+            },
+            {
+              "crate": "reqwest",
+              "direct_deps": 11,
+              "downloads": 1095750158,
+              "github": "seanmonstar/reqwest",
+              "license": "Apache-2.0",
+              "msrv": "n/a",
+              "no_std_support": false,
+              "open_issues": 507,
+              "stars": 12050,
+              "version": "0.13.5",
+              "wasm_support": true
+            },
+            {
+              "crate": "ureq",
+              "direct_deps": 21,
+              "downloads": 332466009,
+              "github": "algesten/ureq",
+              "license": "Apache-2.0",
+              "msrv": "n/a",
+              "no_std_support": false,
+              "open_issues": 46,
+              "stars": 2256,
+              "version": "3.6.1",
+              "wasm_support": false
+            },
+            {
+              "crate": "hyper",
+              "direct_deps": 17,
+              "downloads": 1333682075,
+              "github": "hyperium/hyper",
+              "license": "MIT",
+              "msrv": "n/a",
+              "no_std_support": false,
+              "open_issues": 233,
+              "stars": 16610,
+              "version": "1.13.1",
+              "wasm_support": false
+            },
+            {
+              "crate": "isahc",
+              "direct_deps": 12,
+              "downloads": 18971848,
+              "github": "sagebind/isahc",
+              "license": "MIT",
+              "msrv": "n/a",
+              "no_std_support": false,
+              "open_issues": 42,
+              "stars": 794,
+              "version": "2.0.2",
               "wasm_support": false
             }
           ],
-          "set": [],
+          "set": [
+            "reqwest",
+            "ureq",
+            "hyper",
+            "isahc"
+          ],
           "source": "crates.io API + GitHub API + raw manifests",
           "status": "ok"
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.competitors",
-        "updated_at": "2026-12-27T05:07:25Z",
+        "updated_at": "2026-12-28T05:00:15Z",
         "ver": 1
       },
       "docs": {
@@ -152,12 +160,12 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.docs",
-        "updated_at": "2026-12-27T05:07:25Z",
+        "updated_at": "2026-12-28T05:00:15Z",
         "ver": 1
       },
       "git": {
         "data": {
-          "commits_90d": 72,
+          "commits_90d": 75,
           "contributors": 3,
           "last_commit_age_days": 0,
           "source": "git log/shortlog/tag",
@@ -166,7 +174,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.git",
-        "updated_at": "2026-12-27T05:07:25Z",
+        "updated_at": "2026-12-28T05:00:15Z",
         "ver": 1
       },
       "graph": {
@@ -209,7 +217,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.graph",
-        "updated_at": "2026-12-27T05:07:25Z",
+        "updated_at": "2026-12-28T05:00:15Z",
         "ver": 1
       },
       "platform": {
@@ -228,7 +236,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.platform",
-        "updated_at": "2026-12-27T05:07:24Z",
+        "updated_at": "2026-12-28T05:00:08Z",
         "ver": 1
       },
       "progress": {
@@ -244,7 +252,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.progress",
-        "updated_at": "2026-12-27T05:07:25Z",
+        "updated_at": "2026-12-28T05:00:15Z",
         "ver": 1
       },
       "secrets": {
@@ -256,7 +264,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.secrets",
-        "updated_at": "2026-12-27T05:07:34Z",
+        "updated_at": "2026-12-28T05:00:19Z",
         "ver": 1
       },
       "security": {
@@ -268,22 +276,17 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.security",
-        "updated_at": "2026-12-27T05:07:24Z",
+        "updated_at": "2026-12-28T05:00:08Z",
         "ver": 1
       },
       "size": {
         "data": {
-          "artifacts": 3,
           "dir": "/home/wyatt/dev/src/github.com/WyattAu/fetch-kit/target/release",
-          "largest_bytes": 0,
-          "largest_name": "",
-          "source": "artifact stat (existing build output)",
-          "status": "ok",
-          "total_bytes": 0
+          "status": "not-built"
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.size",
-        "updated_at": "2026-12-27T05:07:25Z",
+        "updated_at": "2026-12-28T05:00:15Z",
         "ver": 1
       }
     },
@@ -340,6 +343,14 @@
         {
           "ts": "2026-12-26T20:11:06Z",
           "value": 2843.0
+        },
+        {
+          "ts": "2026-12-27T05:01:26Z",
+          "value": 2862.0
+        },
+        {
+          "ts": "2026-12-27T05:07:36Z",
+          "value": 2862.0
         }
       ],
       "ci.pass_rate.30d": [
@@ -394,6 +405,14 @@
         {
           "ts": "2026-12-26T20:11:06Z",
           "value": 0.6
+        },
+        {
+          "ts": "2026-12-27T05:01:26Z",
+          "value": 0.6
+        },
+        {
+          "ts": "2026-12-27T05:07:36Z",
+          "value": 0.603
         }
       ],
       "ci.runs_completed.30d": [
@@ -448,6 +467,14 @@
         {
           "ts": "2026-12-26T20:11:06Z",
           "value": 60.0
+        },
+        {
+          "ts": "2026-12-27T05:01:26Z",
+          "value": 60.0
+        },
+        {
+          "ts": "2026-12-27T05:07:36Z",
+          "value": 58.0
         }
       ],
       "security.advisories.open": [
@@ -501,6 +528,14 @@
         },
         {
           "ts": "2026-12-26T20:11:06Z",
+          "value": 0.0
+        },
+        {
+          "ts": "2026-12-27T05:01:26Z",
+          "value": 0.0
+        },
+        {
+          "ts": "2026-12-27T05:07:36Z",
           "value": 0.0
         }
       ],
@@ -556,6 +591,14 @@
         {
           "ts": "2026-12-26T20:11:06Z",
           "value": 1.0
+        },
+        {
+          "ts": "2026-12-27T05:01:26Z",
+          "value": 1.0
+        },
+        {
+          "ts": "2026-12-27T05:07:36Z",
+          "value": 1.0
         }
       ]
     },
@@ -572,7 +615,7 @@
         "name": "cargo.downloads",
         "source": "https://crates.io/crates/fetch-kit",
         "unit": "count",
-        "value": 2862
+        "value": 2936
       },
       {
         "label": "measured",
@@ -586,14 +629,14 @@
         "name": "ci.pass_rate.30d",
         "source": "https://github.com/WyattAu/fetch-kit/actions",
         "unit": "ratio",
-        "value": 0.603
+        "value": 0.6
       },
       {
         "label": "measured",
         "name": "ci.runs_completed.30d",
         "source": "https://github.com/WyattAu/fetch-kit/actions",
         "unit": "count",
-        "value": 58
+        "value": 60
       },
       {
         "label": "measured",
@@ -660,132 +703,6 @@
       },
       {
         "label": "measured",
-        "name": "size.artifacts",
-        "source": "artifact stat (existing build output)",
-        "unit": "count",
-        "value": 3
-      },
-      {
-        "label": "measured",
-        "name": "size.total_bytes",
-        "source": "artifact stat (existing build output)",
-        "unit": "bytes",
-        "value": 0
-      },
-      {
-        "label": "measured",
-        "name": "size.largest_bytes",
-        "source": "artifact stat (existing build output)",
-        "unit": "bytes",
-        "value": 0
-      },
-      {
-        "label": "measured",
-        "name": "bench.client-build.p50",
-        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
-        "unit": "millis",
-        "value": 2.8386182941176474
-      },
-      {
-        "label": "measured",
-        "name": "bench.client-build.p95",
-        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
-        "unit": "millis",
-        "value": 3.434429117647059
-      },
-      {
-        "label": "measured",
-        "name": "bench.client-build.p99",
-        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
-        "unit": "millis",
-        "value": 3.674971117647059
-      },
-      {
-        "label": "measured",
-        "name": "bench.client-build-with-base-url.p50",
-        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
-        "unit": "millis",
-        "value": 2.7334538823529413
-      },
-      {
-        "label": "measured",
-        "name": "bench.client-build-with-base-url.p95",
-        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
-        "unit": "millis",
-        "value": 3.0768402352941178
-      },
-      {
-        "label": "measured",
-        "name": "bench.client-build-with-base-url.p99",
-        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
-        "unit": "millis",
-        "value": 3.161896764705882
-      },
-      {
-        "label": "measured",
-        "name": "bench.client-builder-chaining.p50",
-        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
-        "unit": "millis",
-        "value": 2.7800304666666666
-      },
-      {
-        "label": "measured",
-        "name": "bench.client-builder-chaining.p95",
-        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
-        "unit": "millis",
-        "value": 4.2172862
-      },
-      {
-        "label": "measured",
-        "name": "bench.client-builder-chaining.p99",
-        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
-        "unit": "millis",
-        "value": 4.591896733333334
-      },
-      {
-        "label": "measured",
-        "name": "bench.client-builder-default.p50",
-        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
-        "unit": "millis",
-        "value": 0.00011426234957824484
-      },
-      {
-        "label": "measured",
-        "name": "bench.client-builder-default.p95",
-        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
-        "unit": "millis",
-        "value": 0.000151934905503873
-      },
-      {
-        "label": "measured",
-        "name": "bench.client-builder-default.p99",
-        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
-        "unit": "millis",
-        "value": 0.00016145370161938668
-      },
-      {
-        "label": "measured",
-        "name": "bench.client-builder-with-options.p50",
-        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
-        "unit": "millis",
-        "value": 0.00015263328536928113
-      },
-      {
-        "label": "measured",
-        "name": "bench.client-builder-with-options.p95",
-        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
-        "unit": "millis",
-        "value": 0.0001952603627597001
-      },
-      {
-        "label": "measured",
-        "name": "bench.client-builder-with-options.p99",
-        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
-        "unit": "millis",
-        "value": 0.00022367686072428163
-      },
-      {
-        "label": "measured",
         "name": "progress.todo",
         "source": "source scan (raw word counts incl. tests) + GitHub open issues+PRs",
         "unit": "count",
@@ -818,6 +735,6 @@
   },
   "fmt": "estate.data",
   "kind": "estate.metrics.snapshot",
-  "updated_at": "2026-12-27T05:07:36Z",
+  "updated_at": "2026-12-28T05:00:20Z",
   "ver": 1
 }
