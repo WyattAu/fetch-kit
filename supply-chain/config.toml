@@ -448,8 +448,8 @@ criteria = "safe-to-deploy"
 version = "0.11.18"
 criteria = "safe-to-deploy"
 
-[[exemptions.quinn-udp]]
-version = "0.5.15"
+[[exemptions.quinn-proto]]
+version = "0.11.19"
 criteria = "safe-to-deploy"
 
 [[exemptions.quote]]
@@ -598,6 +598,10 @@ criteria = "safe-to-deploy"
 
 [[exemptions.serde_json]]
 version = "1.0.151"
+criteria = "safe-to-deploy"
+
+[[exemptions.serde_json]]
+version = "1.0.157"
 criteria = "safe-to-deploy"
 
 [[exemptions.serde_urlencoded]]
