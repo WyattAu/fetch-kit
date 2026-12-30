@@ -19,9 +19,9 @@ Resilient HTTP client for Rust: retry, circuit breaker, connection pooling, and 
 <table>
 <tr><th>metric</th><th>value</th><th>Δ</th></tr>
 <tr><td>cargo.version.published</td><td>0.2.4</td><td></td></tr>
-<tr><td>downloads</td><td>3,125</td><td><sub>↑</sub></td></tr>
+<tr><td>downloads</td><td>3,165</td><td><sub>↑</sub></td></tr>
 <tr><td>crate_count</td><td>1</td><td><sub>=</sub></td></tr>
-<tr><td>ci.pass_rate.30d</td><td>60.0 %</td><td><sub>=</sub></td></tr>
+<tr><td>ci.pass_rate.30d</td><td>56.7 %</td><td><sub>=</sub></td></tr>
 <tr><td>ci.runs_completed.30d</td><td>60</td><td><sub>=</sub></td></tr>
 <tr><td>security.advisories.open</td><td>0</td><td><sub>=</sub></td></tr>
 <tr><td>advisories vulns</td><td>0</td><td></td></tr>
@@ -71,11 +71,11 @@ Resilient HTTP client for Rust: retry, circuit breaker, connection pooling, and 
 
 | Crate | Version | Downloads | Stars | Issues | MSRV | Deps | wasm | no_std |
 |---|---|---|---|---|---|---|---|---|
-| fetch-kit | 0.2.4 | 3125 | 0 | 8 | n/a | 10 | false | false |
-| reqwest | 0.13.6 | 1104451451 | 12057 | 503 | n/a | 11 | true | false |
-| ureq | 3.6.1 | 335898253 | 2260 | 48 | n/a | 21 | false | false |
-| hyper | 1.13.1 | 1343502569 | 16602 | 236 | n/a | 17 | false | false |
-| isahc | 2.0.2 | 18991454 | 795 | 43 | n/a | 12 | false | false |
+| fetch-kit | 0.2.4 | 3165 | 0 | 8 | n/a | 10 | false | false |
+| reqwest | 0.13.6 | 1107503789 | 12058 | 506 | n/a | 11 | true | false |
+| ureq | 3.6.1 | 337134677 | 2263 | 49 | n/a | 21 | false | false |
+| hyper | 1.13.1 | 1347033334 | 16601 | 236 | n/a | 17 | false | false |
+| isahc | 2.0.2 | 18997402 | 796 | 44 | n/a | 12 | false | false |
 </details>
 
 ```mermaid
@@ -112,11 +112,11 @@ xychart-beta
 
 | Crate | Version | Downloads | Stars | Issues | MSRV | Deps | wasm | no_std |
 |---|---|---|---|---|---|---|---|---|
-| fetch-kit | 0.2.4 | 3125 | 0 | 8 | n/a | 10 | false | false |
-| reqwest | 0.13.6 | 1104451451 | 12057 | 503 | n/a | 11 | true | false |
-| ureq | 3.6.1 | 335898253 | 2260 | 48 | n/a | 21 | false | false |
-| hyper | 1.13.1 | 1343502569 | 16602 | 236 | n/a | 17 | false | false |
-| isahc | 2.0.2 | 18991454 | 795 | 43 | n/a | 12 | false | false |
+| fetch-kit | 0.2.4 | 3165 | 0 | 8 | n/a | 10 | false | false |
+| reqwest | 0.13.6 | 1107503789 | 12058 | 506 | n/a | 11 | true | false |
+| ureq | 3.6.1 | 337134677 | 2263 | 49 | n/a | 21 | false | false |
+| hyper | 1.13.1 | 1347033334 | 16601 | 236 | n/a | 17 | false | false |
+| isahc | 2.0.2 | 18997402 | 796 | 44 | n/a | 12 | false | false |
 </details>
 <!-- estate-metrics managed: end -->
 
