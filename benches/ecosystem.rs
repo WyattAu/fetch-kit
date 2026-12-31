@@ -5,7 +5,7 @@
 //! network throughput. The fixture server is a raw TCP listener serving a
 //! fixed JSON payload — no HTTP framework dependency.
 
-use criterion::{black_box, criterion_group, criterion_main, Criterion};
+use criterion::{Criterion, black_box, criterion_group, criterion_main};
 use std::io::{Read, Write};
 use std::net::TcpListener;
 use std::sync::Arc;
@@ -42,7 +42,10 @@ impl FixtureServer {
         });
         (
             format!("http://{addr}"),
-            FixtureServer { shutdown, handle: Some(handle) },
+            FixtureServer {
+                shutdown,
+                handle: Some(handle),
+            },
         )
     }
 }
@@ -66,9 +69,7 @@ fn bench_ecosystem(c: &mut Criterion) {
         .build()
         .expect("bench runtime");
 
-    let fk_client = fetch_kit::Client::builder()
-        .base_url(base.clone())
-        .build();
+    let fk_client = fetch_kit::Client::builder().base_url(base.clone()).build();
 
     let rw_client = reqwest::Client::builder().build().expect("client");
 
@@ -79,14 +80,8 @@ fn bench_ecosystem(c: &mut Criterion) {
     group.bench_function("fetch-kit", |b| {
         b.iter(|| {
             runtime.block_on(async {
-                let resp = fk_client
-                    .get("/json")
-                    .send()
-                    .await
-                    .expect("send");
-                let _ = black_box(
-                    resp.json::<serde_json::Value>().await,
-                );
+                let resp = fk_client.get("/json").send().await.expect("send");
+                let _ = black_box(resp.json::<serde_json::Value>().await);
             })
         })
     });
