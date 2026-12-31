@@ -1,6 +1,6 @@
 [package]
 name = "fetch-kit"
-version = "0.2.4"
+version = "0.2.5"
 edition = "2024"
 rust-version = "1.85"
 description = "Resilient HTTP client for Rust: retry, circuit breaker, connection pooling, and typed JSON helpers built on reqwest, with a native middleware stack that mirrors the reqwest-middleware shape"
@@ -34,6 +34,7 @@ tokio = { version = "1", features = ["rt-multi-thread", "macros", "test-util"] }
 serde = { version = "1", features = ["derive"] }
 criterion = { version = "0.5", features = ["html_reports"] }
 http = "1"
+reqwest = { version = "0.13", default-features = false, features = ["form", "query"] }
 # Wire-level integration tests (tests/wire.rs): a real HTTP server on loopback.
 wiremock = "0.6"
 

@@ -58,10 +58,21 @@ pub use error::FetchError;
 pub use reqwest::Response;
 
 /// A resilient HTTP client with retry, timeout, and typed JSON support.
-#[derive(Clone, Debug)]
+#[derive(Clone)]
 pub struct Client {
     inner: ClientWithMiddleware,
     pub(crate) base_url: Option<String>,
+}
+
+// Manual Debug: the inner reqwest client's derived Debug renders the
+// default headers, which routinely carry bearer tokens (estate-keys
+// doctrine: tokens live in env/config and never in logs). Redact.
+impl std::fmt::Debug for Client {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        f.debug_struct("Client")
+            .field("base_url", &self.base_url)
+            .finish_non_exhaustive()
+    }
 }
 
 /// Builder for constructing a [`Client`] with custom configuration.

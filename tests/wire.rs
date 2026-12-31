@@ -509,3 +509,22 @@ async fn multipart_upload_carries_text_and_file_parts() {
     assert_eq!(resp.text().await.unwrap(), "stored");
     server.verify().await;
 }
+
+/// REQ (debug): Client's Debug output never renders default headers —
+/// they routinely carry bearer tokens (estate-keys: tokens never in
+/// logs). Caught via fleet-daemon's leak guard against 0.2.4.
+#[test]
+fn client_debug_does_not_render_default_headers() {
+    use fetch_kit::ClientBuilder;
+    let mut headers = reqwest::header::HeaderMap::new();
+    headers.insert(
+        reqwest::header::AUTHORIZATION,
+        reqwest::header::HeaderValue::from_str("Bearer sekrit-token").expect("valid header value"),
+    );
+    let client = ClientBuilder::new().default_headers(headers).build();
+    let rendered = format!("{client:?}");
+    assert!(
+        !rendered.contains("sekrit-token"),
+        "Client Debug leaks default headers: {rendered}"
+    );
+}
