@@ -57,6 +57,11 @@ base-url = []
 name = "fetch_kit_bench"
 harness = false
 
+# Ecosystem comparison vs raw reqwest (loopback fixture server).
+[[bench]]
+name = "ecosystem"
+harness = false
+
 [lints.clippy]
 unwrap_used = "warn"
 expect_used = "warn"

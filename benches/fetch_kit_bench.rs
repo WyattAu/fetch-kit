@@ -1,6 +1,11 @@
 // The bench drives the builder knobs; the retry-shaped ones live behind
 // the `retry` feature, so the retry-heavy benches are feature-gated and a
 // stub main keeps `--no-default-features --all-targets` compiling.
+//
+// Input scale note (ROADMAP 27Q2-S1): these are builder/client
+// construction micro-benches with no dataset surface — nothing to scale
+// here. Bulk-payload scaling lives in `benches/ecosystem.rs`
+// (`ecosystem_json_get_scale`: generated 10 KiB / 100 KiB / 1 MiB feeds).
 use criterion::{Criterion, criterion_group, criterion_main};
 use fetch_kit::ClientBuilder;
 #[cfg(feature = "retry")]
